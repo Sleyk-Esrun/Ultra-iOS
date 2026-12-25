@@ -91,6 +91,23 @@ iPhone, iPad and Apple TV, all in one player. Ultra iOS runs iOS, iPadOS and tvO
 
 ---
 
+## Plays offline. Anywhere.
+
+No login, no account check, no server call. The online bits an app expects are handled or stubbed on your own machine, so a game that once needed a connection just runs, on a plane, off the grid, wherever you are. Nothing phones home.
+
+<div align="center">
+<a href="media/offline.jpg">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="media/offline-dark.jpg">
+<img src="media/offline.jpg" alt="A game running offline, no Wi-Fi needed" width="900">
+</picture>
+</a>
+<br>
+<i>No Wi-Fi needed. (Click to view full size.)</i>
+</div>
+
+---
+
 ## One player for every iPhone generation
 
 Ultra iOS doesn't target one era. Titles from the very first App Store releases to this year's hits all play in the same desktop app.
