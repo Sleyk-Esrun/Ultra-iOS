@@ -108,6 +108,23 @@ No login, no account check, no server call. The online bits an app expects are h
 
 ---
 
+## Controller-first
+
+Mouse and keyboard work, but Ultra iOS is built for a gamepad. Any controller works, Xbox, PlayStation or a generic pad, with per-stick tuning and hand-made profiles for many titles, so a game designed for touch feels right the moment you pick up the pad.
+
+<div align="center">
+<a href="media/controller.jpg">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="media/controller-dark.jpg">
+<img src="media/controller.jpg" alt="A game on screen with two game controllers" width="900">
+</picture>
+</a>
+<br>
+<i>Any gamepad works. (Click to view full size.)</i>
+</div>
+
+---
+
 ## One player for every iPhone generation
 
 Ultra iOS doesn't target one era. Titles from the very first App Store releases to this year's hits all play in the same desktop app.
