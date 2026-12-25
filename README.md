@@ -76,9 +76,9 @@ Ultra iOS doesn't target one era. Titles from the very first App Store releases 
 - **Generation III (2014 to now)** iOS 8 and modern. Apple Arcade, Metal, and today's biggest titles.
 
 <div align="center">
-<img src="media/iphone-generations.webp" alt="From the original iPhone to today" width="900">
+<img src="media/every-screen.jpg" alt="iPhone, iPad and Apple TV each running a game" width="900">
 <br>
-<i>From the original iPhone to today. Every generation, one player.</i>
+<i>One library, every screen: iPhone, iPad and Apple TV, each running its own game. (iOS, iPadOS and tvOS.)</i>
 </div>
 
 ---
