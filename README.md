@@ -20,9 +20,9 @@
 
 ## What is Ultra iOS?
 
-The iPhone quietly became one of the largest gaming platforms on earth. For over fifteen years studios poured real craft into it: console grade racers, original RPGs, genre defining experiments that existed nowhere else. Almost all of it lives on a device that was never built to keep it. Titles get pulled from the App Store, system updates leave older apps behind, servers switch off, and the phones they lived on end up broken or recycled. When that happens, a game you paid for is simply gone.
-
 **Ultra iOS is a native execution compatibility engine.** It runs the original, unmodified game code from iOS, iPadOS and tvOS directly on your PC, executing the real ARM32 and ARM64 binaries locally, so your favorite Apple Arcade titles, delisted classics and exclusives play natively on Windows and Linux. No jailbreak. No emulated phone. No hacks.
+
+The iPhone quietly became one of the largest gaming platforms on earth. For over fifteen years studios poured real craft into it: console grade racers, original RPGs, genre defining experiments that existed nowhere else. Almost all of it lives on a device that was never built to keep it. Titles get pulled from the App Store, system updates leave older apps behind, servers switch off, and the phones they lived on end up broken or recycled. When that happens, a game you paid for is simply gone.
 
 > It ships with **no** games and distributes **none**. You bring your own decrypted apps that you own. We built the engine; you keep your library.
 
@@ -59,12 +59,6 @@ Rather than pretending to be an entire iPhone, Ultra iOS runs the game's own cod
 - **Save locally.** Your progress lives on your machine. Saves are free, always, with no account required.
 - **Fully offline.** Logins, account checks, telemetry and the online services some games expect are handled or stubbed locally. Nothing phones home.
 
-<div align="center">
-<a href="media/game-page.jpg"><img src="media/game-page.jpg" alt="Per-game setup: screen, resolution, display mode, controller" width="760"></a>
-<br>
-<i>Point it at a game you own, set your screen and controls, and press Play. (Click to view full size.)</i>
-</div>
-
 ---
 
 ## One player for every iPhone generation
@@ -75,12 +69,6 @@ Ultra iOS doesn't target one era. Titles from the very first App Store releases 
 - **Generation II (2010 to 2016)** iOS 4 to 9. The golden age of premium mobile games.
 - **Generation III (2014 to now)** iOS 8 and modern. Apple Arcade, Metal, and today's biggest titles.
 
-<div align="center">
-<a href="media/ultra-mode.jpg"><img src="media/ultra-mode.jpg" alt="Ultra Mode shelf spanning many eras" width="820"></a>
-<br>
-<i>Every generation in one app, from the 2008 classics to today's Apple Arcade hits. (Click to view full size.)</i>
-</div>
-
 ---
 
 ## Ultra Mode and community themes
@@ -88,10 +76,14 @@ Ultra iOS doesn't target one era. Titles from the very first App Store releases 
 **Ultra Mode** turns Ultra iOS into a full-screen, console-style front-end: box art on a shelf, gameplay previews, genre filters and full controller navigation. It is yours to reskin. The **Theme Maker** lets anyone build a look (layout, shelf style, colours, background) and share it in the community gallery.
 
 <div align="center">
+<a href="media/ultra-mode.jpg"><img src="media/ultra-mode.jpg" alt="Ultra Mode, the full-screen front-end" width="840"></a>
+<br>
+<i>Ultra Mode: a full-screen front-end you drive with a controller. A real shelf to set your games on. (Click to view full size.)</i>
+<br><br>
 <table>
 <tr>
-<td align="center" width="50%"><a href="media/library-shelf.jpg"><img src="media/library-shelf.jpg"></a><br><b>Ultra Mode, one theme</b></td>
-<td align="center" width="50%"><a href="media/native-code.jpg"><img src="media/native-code.jpg"></a><br><b>Ultra Mode, another</b></td>
+<td align="center" width="50%"><a href="media/library-shelf.jpg"><img src="media/library-shelf.jpg"></a><br><b>A community theme</b></td>
+<td align="center" width="50%"><a href="media/native-code.jpg"><img src="media/native-code.jpg"></a><br><b>Another look</b></td>
 </tr>
 </table>
 <a href="media/theme-maker.jpg"><img src="media/theme-maker.jpg" alt="The Theme Maker" width="820"></a>
@@ -154,6 +146,15 @@ After launch, an optional **Ultra iOS+** subscription adds conveniences on top:
 - **Cloud Sync** a private, encrypted backup of your Apple Arcade saves that moves between PCs, with 5 GB of storage. Individual keeps one PC linked at a time; **Family** links up to five.
 
 Everything is encrypted and never shared, you can cancel anytime with your local saves unaffected, and more is added over time.
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%"><a href="media/family-profiles.jpg"><img src="media/family-profiles.jpg"></a><br><b>Family: a profile for everyone</b></td>
+<td align="center" width="50%"><a href="media/stats-milestones.png"><img src="media/stats-milestones.png"></a><br><b>Stats and milestones</b></td>
+</tr>
+</table>
+</div>
 
 ---
 
