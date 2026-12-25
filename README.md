@@ -75,6 +75,12 @@ Ultra iOS doesn't target one era. Titles from the very first App Store releases 
 - **Generation II (2010 to 2016)** iOS 4 to 9. The golden age of premium mobile games.
 - **Generation III (2014 to now)** iOS 8 and modern. Apple Arcade, Metal, and today's biggest titles.
 
+<div align="center">
+<img src="media/iphone-generations.webp" alt="From the original iPhone to today" width="900">
+<br>
+<i>From the original iPhone to today. Every generation, one player.</i>
+</div>
+
 ---
 
 ## Ultra Mode and community themes
