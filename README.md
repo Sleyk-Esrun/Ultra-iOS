@@ -59,6 +59,12 @@ Rather than pretending to be an entire iPhone, Ultra iOS runs the game's own cod
 - **Save locally.** Your progress lives on your machine. Saves are free, always, with no account required.
 - **Fully offline.** Logins, account checks, telemetry and the online services some games expect are handled or stubbed locally. Nothing phones home.
 
+<div align="center">
+<a href="media/launch-options.png"><img src="media/launch-options.png" alt="Pick a game, then choose screen, resolution, display and controller" width="840"></a>
+<br>
+<i>Pick a game, choose your screen, resolution, display and controller, then press Play. (Click to view full size.)</i>
+</div>
+
 ---
 
 ## One player for every iPhone generation
