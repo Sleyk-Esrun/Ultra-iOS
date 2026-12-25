@@ -67,6 +67,18 @@ Rather than pretending to be an entire iPhone, Ultra iOS runs the game's own cod
 
 ---
 
+## Play across all your Apple devices
+
+iPhone, iPad and Apple TV, all in one player. Ultra iOS runs iOS, iPadOS and tvOS games, so the title you loved on a phone plays just as well on a tablet or up on the big screen, with a controller in hand.
+
+<div align="center">
+<a href="media/apple-devices.jpg"><img src="media/apple-devices.jpg" alt="iPhone, iPad and Apple TV each running a game" width="940"></a>
+<br>
+<i>One library, every screen. (Click to view full size.)</i>
+</div>
+
+---
+
 ## One player for every iPhone generation
 
 Ultra iOS doesn't target one era. Titles from the very first App Store releases to this year's hits all play in the same desktop app.
@@ -74,12 +86,6 @@ Ultra iOS doesn't target one era. Titles from the very first App Store releases 
 - **Generation I (2008 to 2010)** iPhone OS 2 to 4, 32-bit code. The classics that started the App Store.
 - **Generation II (2010 to 2016)** iOS 4 to 9. The golden age of premium mobile games.
 - **Generation III (2014 to now)** iOS 8 and modern. Apple Arcade, Metal, and today's biggest titles.
-
-<div align="center">
-<img src="media/every-screen.jpg" alt="iPhone, iPad and Apple TV each running a game" width="900">
-<br>
-<i>One library, every screen: iPhone, iPad and Apple TV, each running its own game. (iOS, iPadOS and tvOS.)</i>
-</div>
 
 ---
 
