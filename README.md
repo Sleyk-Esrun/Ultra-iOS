@@ -27,9 +27,9 @@ The iPhone quietly became one of the largest gaming platforms on earth. For over
 > It ships with **no** games and distributes **none**. You bring your own decrypted apps that you own. We built the engine; you keep your library.
 
 <div align="center">
-<a href="media/ultra-mode.jpg"><img src="media/ultra-mode.jpg" alt="Ultra Mode, the full-screen front-end" width="840"></a>
+<a href="media/setup-library.jpg"><img src="media/setup-library.jpg" alt="The Ultra iOS library" width="840"></a>
 <br>
-<i>Ultra Mode: a full-screen front-end you drive with a controller. A real shelf to set your games on. (Click to view full size.)</i>
+<i>Every iOS game you own, as an app on your desktop. One library, sorted by status, with search and filters. (Click to view full size.)</i>
 </div>
 
 ---
@@ -76,9 +76,9 @@ Ultra iOS doesn't target one era. Titles from the very first App Store releases 
 - **Generation III (2014 to now)** iOS 8 and modern. Apple Arcade, Metal, and today's biggest titles.
 
 <div align="center">
-<a href="media/setup-library.jpg"><img src="media/setup-library.jpg" alt="The Ultra iOS library" width="820"></a>
+<a href="media/ultra-mode.jpg"><img src="media/ultra-mode.jpg" alt="Ultra Mode shelf spanning many eras" width="820"></a>
 <br>
-<i>Your whole collection in one library, sorted by status, with search and filters. (Click to view full size.)</i>
+<i>Every generation in one app, from the 2008 classics to today's Apple Arcade hits. (Click to view full size.)</i>
 </div>
 
 ---
