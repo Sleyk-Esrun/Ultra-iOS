@@ -14,6 +14,13 @@
 
 **[Website](https://ultraios.org) · [Compatibility](https://ultraios.org/compatibility.html) · [FAQ](https://ultraios.org/faq.html) · [Discord](https://discord.gg/md4Dr23c4e) · [YouTube](https://www.youtube.com/@OfficialUltraiOS)**
 
+<a href="media/hero.jpg">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="media/hero-dark.jpg">
+<img src="media/hero.jpg" alt="A real iOS game, full screen on your PC" width="900">
+</picture>
+</a>
+
 </div>
 
 ---
@@ -72,7 +79,12 @@ Rather than pretending to be an entire iPhone, Ultra iOS runs the game's own cod
 iPhone, iPad and Apple TV, all in one player. Ultra iOS runs iOS, iPadOS and tvOS games, so the title you loved on a phone plays just as well on a tablet or up on the big screen, with a controller in hand.
 
 <div align="center">
-<a href="media/apple-devices.jpg"><img src="media/apple-devices.jpg" alt="iPhone, iPad and Apple TV each running a game" width="940"></a>
+<a href="media/apple-devices.jpg">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="media/apple-devices-dark.jpg">
+<img src="media/apple-devices.jpg" alt="iPhone, iPad and Apple TV each running a game" width="940">
+</picture>
+</a>
 <br>
 <i>One library, every screen. (Click to view full size.)</i>
 </div>
