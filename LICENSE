@@ -1,0 +1,74 @@
+ULTRA iOS
+
+Copyright (c) Sleyk. All rights reserved.
+
+================================================================================
+ABOUT THIS NOTICE
+================================================================================
+
+Ultra iOS is proprietary software. It is free to use under the terms made
+available by the project, but it is not open source. This repository is the
+public home for Ultra iOS releases, documentation and media. It does not
+contain the Ultra iOS source code.
+
+================================================================================
+THE SOFTWARE
+================================================================================
+
+The Ultra iOS application (the "Software"), including its engine, user
+interface, and all accompanying components distributed from the Releases page,
+is proprietary to and owned by the author. The Software is provided free of
+charge for personal use.
+
+You MAY:
+  - Download, install and use the Software for personal, non-commercial use.
+  - Share links to this repository and to ultraios.org.
+
+You MAY NOT, without prior written permission:
+  - Sell, rent, sublicense or commercially distribute the Software.
+  - Reverse engineer, decompile or disassemble the Software, except to the
+    extent such restriction is prohibited by applicable law.
+  - Modify, repackage or redistribute the Software or its components.
+  - Remove or alter any notices contained in the Software.
+
+The Software ships with no games and distributes none. It runs only decrypted
+applications that the user already owns and is lawfully entitled to use. The
+Software does not break, bypass or remove any digital rights management or
+copy protection, and it refuses to load applications that remain encrypted.
+Ultra iOS does not support or condone piracy. Keeping a lawful personal copy
+of software you own is your responsibility, and copyright law varies by
+jurisdiction.
+
+================================================================================
+DOCUMENTATION AND MEDIA IN THIS REPOSITORY
+================================================================================
+
+The text documentation in this repository (such as README.md and
+CHANGELOG.md) may be quoted and linked for the purpose of describing or
+referring to Ultra iOS, with attribution.
+
+The images in the media/ folder are provided for use in coverage of and
+reference to Ultra iOS. Screenshots of the Software may incidentally include
+third-party game names and artwork; those remain the property of their
+respective owners and are shown for identification only.
+
+================================================================================
+TRADEMARKS AND THIRD-PARTY RIGHTS
+================================================================================
+
+Ultra iOS is an independent project and is not affiliated with, authorized by,
+or endorsed by Apple Inc. iOS, iPadOS, tvOS, Apple Arcade and Metal are
+trademarks of Apple Inc. All other product names, logos, game titles and
+brands are the property of their respective owners. Their use is for
+identification and descriptive purposes only and does not imply endorsement.
+
+================================================================================
+DISCLAIMER OF WARRANTY
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
